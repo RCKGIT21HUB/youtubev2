@@ -1,0 +1,120 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+  
+}
+body{min-height: 300vh;
+    
+}
+
+.header{
+    display: flex;
+    flex-wrap: wrap;
+justify-content: space-between;
+height: 100px;
+background-color: #ffffff;
+position: sticky;
+top: 0;
+z-index: 2;
+box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.header input{margin-top: 30px;
+    margin-right: 280px;
+    padding: 15px;
+    width: 300px;
+    height: 30px;
+    text-align: start;
+    color: black;
+    border:none;
+    border-radius: 9px;
+    outline: none;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.547);
+}
+
+.video-principal h2{margin-top: 10px;
+    margin-left: 30px;
+}
+
+.video-principal iframe{
+    margin-left: 30px;
+    margin-top: 30px;
+}
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.actions{display: flex;
+    flex-wrap: wrap;
+    margin-left: 30px;
+}
+
+.actions button{border: none;
+    background-color: #eae9e9;
+    border-radius: 10px;
+    padding: 5px;
+    margin-left: 20px;
+}
+.actions button:hover{background-color: #c9c9c9;
+    cursor: pointer;
+}
+
+
+.canal { display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    margin-bottom: 14px;
+}
+.foto { margin-left: 30px;
+    width: 40px; 
+    height: 40px;
+    border-radius: 50%;
+    background: #e53935;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 17px;
+    flex-shrink: 0; 
+}
+
+.canal-info { 
+    flex: 1;
+ }
+
+.canal-info b { 
+    display: block;
+    font-size: 15px;
+}
+.canal-info span { 
+    color: #aaa;
+    font-size: 12px;
+}
+.canal button { 
+    padding: 8px 16px;
+    background: #ebebeb;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 360px;
+}
+
+.barra-lateral { 
+    position:absolute;
+    top: 130px;
+    left: 730px;
+    bottom: 1px;
+    z-index:1;
+}
+
+
